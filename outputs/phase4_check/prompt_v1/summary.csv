@@ -1,0 +1,5 @@
+strategy,n,correct,accuracy,tokens_total,tokens_mean,tokens_median,latency_total_ms,latency_mean_ms,latency_median_ms,avg_generations,truncation_rate,invalid_rate,parse_failure_rate,failure_rate,token_efficiency_correct_per_token,frac_additional,accuracy_stopped_early,accuracy_additional,comparison,accuracy_diff_pp,ci95_low_pp,ci95_high_pp,relative_token_savings_vs_B
+A,5,0,0.0,480,96.0,96.0,12830.742,2566.1484,2399.44,1.0,1.0,1.0,0.0,1.0,0.0,,,,,,,,
+B,5,0,0.0,1875,375.0,370.0,47356.611000000004,9471.3222,9280.029,4.0,0.85,1.0,0.15,1.0,0.0,,,,B - A,0.0,0.0,0.0,
+C1,5,0,0.0,1875,375.0,370.0,47356.611000000004,9471.3222,9280.029,4.0,0.85,1.0,0.15,1.0,0.0,1.0,,0.0,C1 - B,0.0,0.0,0.0,0.0
+C2,5,0,0.0,1875,375.0,370.0,47356.611000000004,9471.3222,9280.029,4.0,0.85,1.0,0.15,1.0,0.0,1.0,,0.0,C2 - B,0.0,0.0,0.0,0.0

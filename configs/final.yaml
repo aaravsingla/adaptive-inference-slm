@@ -1,0 +1,47 @@
+# FROZEN CONFIGURATION (Phase 5 gate, 2026-10-09T10:50Z).
+# Copied from configs/default.yaml after the 50-question validation run.
+# Validation checks (outputs/validation/summary.json): invalid <= 2%, truncation <= 2%,
+# greedy accuracy 39/50 = 78% (inside 20-90%, so difficulty unchanged), runtime ~4.2 s/question.
+# Nothing in this file may change after the test set is evaluated.
+
+# Default configuration. configs/final.yaml is a frozen copy written at the
+# end of Phase 5, before the test set is evaluated for the first time.
+
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  dtype: float16
+  device: cuda
+
+prompt:
+  # v5 (Phase 4): v1 produced long LaTeX explanations that hit the 96-token
+  # limit on every greedy output. Wording revised for format only (truncation,
+  # invalid answers, working shown); max_new_tokens unchanged. See report.md.
+  system: "You are a careful assistant that solves arithmetic problems."
+  user_template: |-
+    Solve the problem below. Write "Working:" followed by a few short calculation lines in plain text (one calculation per line, no LaTeX, no extra explanation). Then write a last line of exactly this form:
+    Final answer: <integer>
+
+    Example:
+    Problem: Sam has 15 apples and buys 4 bags with 6 apples in each bag. How many apples does Sam have now?
+    Working:
+    4 * 6 = 24
+    15 + 24 = 39
+    Final answer: 39
+
+    Problem: {question}
+
+generation:
+  max_new_tokens: 96
+  temperature: 0.7
+  top_p: 0.9
+  num_sampled: 4          # sample indices 1..4; index 0 is greedy
+  base_seed: 1234         # sampled-output seeds derive from (base_seed, question_id, sample_index)
+
+dataset:
+  generation_seed: 20261009
+  n_validation: 50
+  n_test: 250
+
+evaluation:
+  bootstrap_resamples: 10000
+  bootstrap_seed: 0

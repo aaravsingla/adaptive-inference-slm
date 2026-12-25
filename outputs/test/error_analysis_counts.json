@@ -1,0 +1,79 @@
+{
+  "a_wrong_adaptive_right": 25,
+  "all_wrong": 32,
+  "early_stop_wrong_agreement[C1]": 12,
+  "early_stop_wrong_agreement[C2]": 12,
+  "extra_samples_no_gain[C1]": 34,
+  "extra_samples_no_gain[C2]": 31,
+  "majority_wrong_agreement[B]": 30,
+  "truncated": 13,
+  "n_questions": 250,
+  "supporting_counts": {
+    "discordant_pairs": {
+      "C1_right_B_wrong": 0,
+      "B_right_C1_wrong": 0,
+      "C2_right_B_wrong": 3,
+      "B_right_C2_wrong": 0,
+      "B_right_A_wrong": 23,
+      "A_right_B_wrong": 12,
+      "C1_right_A_wrong": 23,
+      "A_right_C1_wrong": 12,
+      "C2_right_A_wrong": 25,
+      "A_right_C2_wrong": 11
+    },
+    "c1_same_selection_as_b": 250,
+    "c2_differs_from_b": [
+      {
+        "question_id": "q0054",
+        "sampled_answers_1_to_4": [
+          2389,
+          2289,
+          2289,
+          2389
+        ],
+        "B": 2389,
+        "C2": 2289,
+        "reference_answer": 2289
+      },
+      {
+        "question_id": "q0113",
+        "sampled_answers_1_to_4": [
+          5,
+          49,
+          49,
+          5
+        ],
+        "B": 5,
+        "C2": 49,
+        "reference_answer": 49
+      },
+      {
+        "question_id": "q0178",
+        "sampled_answers_1_to_4": [
+          67,
+          214,
+          214,
+          67
+        ],
+        "B": 67,
+        "C2": 214,
+        "reference_answer": 214
+      }
+    ],
+    "b_all_four_samples_identical": 150,
+    "b_all_four_samples_identical_and_wrong": 4,
+    "c1_early_stop_wrong_where_greedy_correct": 4,
+    "eos_outputs_with_text_after_first_final_answer_line": 10,
+    "eos_outputs_with_two_final_answer_markers": 6,
+    "truncated_outputs": 13,
+    "truncated_by_category": {
+      "word_problem": 13
+    },
+    "all_wrong_by_category": {
+      "word_problem": 11,
+      "add_sub": 18,
+      "parentheses": 2,
+      "multiplication": 1
+    }
+  }
+}

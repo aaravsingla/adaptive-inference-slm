@@ -1,0 +1,9781 @@
+{
+  "n_questions": 250,
+  "n_generations": 1250,
+  "bootstrap_seed": 777,
+  "n_bootstrap": 10000,
+  "bootstrap_method": "paired, resample question indices with replacement, numpy default_rng, percentile 2.5/97.5",
+  "parse_check": {
+    "n_disagreements_value_or_validity": 0,
+    "n_value_disagreements": 0,
+    "n_validity_disagreements": 0,
+    "n_truncated_total": 13,
+    "n_invalid_total_mine": 13,
+    "n_invalid_not_truncated_mine": 0,
+    "disagreements": []
+  },
+  "strategies": {
+    "A": {
+      "correct": 193,
+      "n": 250,
+      "accuracy": 0.772,
+      "total_tokens": 8419,
+      "mean_tokens": 33.676,
+      "median_tokens": 32.0,
+      "total_latency_ms": 213183.2500000001,
+      "mean_latency_ms": 852.733,
+      "median_latency_ms": 826.6225,
+      "avg_generations": 1.0,
+      "n_outputs_used": 250,
+      "n_truncated_used": 2,
+      "n_invalid_used": 2,
+      "n_invalid_not_truncated_used": 0,
+      "truncation_rate": 0.008,
+      "invalid_rate": 0.008,
+      "n_failures": 2,
+      "failure_rate": 0.008,
+      "token_efficiency": 0.022924337807340538,
+      "per_category": {
+        "add_sub": {
+          "correct": 40,
+          "n": 62,
+          "accuracy": 0.6451612903225806
+        },
+        "multiplication": {
+          "correct": 61,
+          "n": 62,
+          "accuracy": 0.9838709677419355
+        },
+        "parentheses": {
+          "correct": 50,
+          "n": 63,
+          "accuracy": 0.7936507936507936
+        },
+        "word_problem": {
+          "correct": 42,
+          "n": 63,
+          "accuracy": 0.6666666666666666
+        }
+      }
+    },
+    "B": {
+      "correct": 204,
+      "n": 250,
+      "accuracy": 0.816,
+      "total_tokens": 33928,
+      "mean_tokens": 135.712,
+      "median_tokens": 132.0,
+      "total_latency_ms": 869457.3609999993,
+      "mean_latency_ms": 3477.829444,
+      "median_latency_ms": 3363.5035,
+      "avg_generations": 4.0,
+      "n_outputs_used": 1000,
+      "n_truncated_used": 11,
+      "n_invalid_used": 11,
+      "n_invalid_not_truncated_used": 0,
+      "truncation_rate": 0.011,
+      "invalid_rate": 0.011,
+      "n_failures": 0,
+      "failure_rate": 0.0,
+      "token_efficiency": 0.00601273284602688,
+      "per_category": {
+        "add_sub": {
+          "correct": 37,
+          "n": 62,
+          "accuracy": 0.5967741935483871
+        },
+        "multiplication": {
+          "correct": 59,
+          "n": 62,
+          "accuracy": 0.9516129032258065
+        },
+        "parentheses": {
+          "correct": 60,
+          "n": 63,
+          "accuracy": 0.9523809523809523
+        },
+        "word_problem": {
+          "correct": 48,
+          "n": 63,
+          "accuracy": 0.7619047619047619
+        }
+      }
+    },
+    "C1": {
+      "correct": 204,
+      "n": 250,
+      "accuracy": 0.816,
+      "total_tokens": 22286,
+      "mean_tokens": 89.144,
+      "median_tokens": 74.0,
+      "total_latency_ms": 570877.0180000002,
+      "mean_latency_ms": 2283.5080719999996,
+      "median_latency_ms": 1889.9185,
+      "avg_generations": 2.568,
+      "n_outputs_used": 642,
+      "n_truncated_used": 8,
+      "n_invalid_used": 8,
+      "n_invalid_not_truncated_used": 0,
+      "truncation_rate": 0.012461059190031152,
+      "invalid_rate": 0.012461059190031152,
+      "n_failures": 0,
+      "failure_rate": 0.0,
+      "token_efficiency": 0.00915372879834874,
+      "per_category": {
+        "add_sub": {
+          "correct": 37,
+          "n": 62,
+          "accuracy": 0.5967741935483871
+        },
+        "multiplication": {
+          "correct": 59,
+          "n": 62,
+          "accuracy": 0.9516129032258065
+        },
+        "parentheses": {
+          "correct": 60,
+          "n": 63,
+          "accuracy": 0.9523809523809523
+        },
+        "word_problem": {
+          "correct": 48,
+          "n": 63,
+          "accuracy": 0.7619047619047619
+        }
+      },
+      "n_stopped_after_2": 179,
+      "frac_stopped_after_2": 0.716,
+      "n_needed_additional": 71,
+      "frac_needed_additional": 0.284,
+      "correct_stopped_early": 167,
+      "acc_stopped_early": 0.9329608938547486,
+      "correct_needed_additional": 37,
+      "acc_needed_additional": 0.5211267605633803,
+      "stop_count_distribution": {
+        "2": 179,
+        "3": 0,
+        "4": 71
+      }
+    },
+    "C2": {
+      "correct": 207,
+      "n": 250,
+      "accuracy": 0.828,
+      "total_tokens": 20789,
+      "mean_tokens": 83.156,
+      "median_tokens": 73.5,
+      "total_latency_ms": 532769.8000000002,
+      "mean_latency_ms": 2131.0792,
+      "median_latency_ms": 1889.9185,
+      "avg_generations": 2.416,
+      "n_outputs_used": 604,
+      "n_truncated_used": 7,
+      "n_invalid_used": 7,
+      "n_invalid_not_truncated_used": 0,
+      "truncation_rate": 0.011589403973509934,
+      "invalid_rate": 0.011589403973509934,
+      "n_failures": 0,
+      "failure_rate": 0.0,
+      "token_efficiency": 0.009957188897974891,
+      "per_category": {
+        "add_sub": {
+          "correct": 38,
+          "n": 62,
+          "accuracy": 0.6129032258064516
+        },
+        "multiplication": {
+          "correct": 59,
+          "n": 62,
+          "accuracy": 0.9516129032258065
+        },
+        "parentheses": {
+          "correct": 60,
+          "n": 63,
+          "accuracy": 0.9523809523809523
+        },
+        "word_problem": {
+          "correct": 50,
+          "n": 63,
+          "accuracy": 0.7936507936507936
+        }
+      },
+      "n_stopped_after_2": 179,
+      "frac_stopped_after_2": 0.716,
+      "n_needed_additional": 71,
+      "frac_needed_additional": 0.284,
+      "correct_stopped_early": 167,
+      "acc_stopped_early": 0.9329608938547486,
+      "correct_needed_additional": 40,
+      "acc_needed_additional": 0.5633802816901409,
+      "stop_count_distribution": {
+        "2": 179,
+        "3": 38,
+        "4": 33
+      },
+      "alt_n_stopped_before_4": 217,
+      "alt_acc_stopped_before_4": 0.9124423963133641,
+      "alt_acc_used_all_4": 0.2727272727272727
+    }
+  },
+  "comparisons": {
+    "C1-B": {
+      "acc_diff_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "n_only_first_correct": 0,
+      "n_only_second_correct": 0
+    },
+    "C2-B": {
+      "acc_diff_pp": 1.2,
+      "ci95_pp": [
+        0.0,
+        2.8000000000000003
+      ],
+      "n_only_first_correct": 3,
+      "n_only_second_correct": 0
+    },
+    "B-A": {
+      "acc_diff_pp": 4.3999999999999995,
+      "ci95_pp": [
+        0.0,
+        9.2
+      ],
+      "n_only_first_correct": 23,
+      "n_only_second_correct": 12
+    },
+    "C1_relative_token_savings_vs_B": 0.3431384107521811,
+    "C1_relative_latency_savings_vs_B": 0.34340998925650523,
+    "C2_relative_token_savings_vs_B": 0.38726125913699594,
+    "C2_relative_latency_savings_vs_B": 0.3872387262473236
+  },
+  "majority_first_k": {
+    "1": {
+      "correct": 185,
+      "accuracy": 0.74,
+      "failures": 3,
+      "tokens_total": 8471,
+      "tokens_mean": 33.884
+    },
+    "2": {
+      "correct": 187,
+      "accuracy": 0.748,
+      "failures": 1,
+      "tokens_total": 16927,
+      "tokens_mean": 67.708
+    },
+    "4": {
+      "correct": 204,
+      "accuracy": 0.816,
+      "failures": 0,
+      "tokens_total": 33928,
+      "tokens_mean": 135.712
+    }
+  },
+  "selections": {
+    "A": {
+      "q0001": {
+        "answer": 162,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0003": {
+        "answer": 103,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0004": {
+        "answer": 88,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0006": {
+        "answer": 1029,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0007": {
+        "answer": 948,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0008": {
+        "answer": 475,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0009": {
+        "answer": 1386,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0010": {
+        "answer": 116,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0011": {
+        "answer": 221,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0012": {
+        "answer": 259,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0013": {
+        "answer": 60,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0014": {
+        "answer": 42,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0015": {
+        "answer": 371,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0017": {
+        "answer": 266,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0018": {
+        "answer": 78,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0019": {
+        "answer": 598,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0020": {
+        "answer": 271,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0021": {
+        "answer": 4,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0022": {
+        "answer": 174,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0023": {
+        "answer": 161,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0024": {
+        "answer": 23,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0025": {
+        "answer": -555,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0026": {
+        "answer": 1440,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0027": {
+        "answer": 96,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0028": {
+        "answer": -115,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0029": {
+        "answer": null,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0030": {
+        "answer": 1241,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0031": {
+        "answer": 28,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0033": {
+        "answer": 858,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0034": {
+        "answer": 180,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0036": {
+        "answer": 374,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0039": {
+        "answer": 291,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0040": {
+        "answer": 2019,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0041": {
+        "answer": 540,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0042": {
+        "answer": 570,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0043": {
+        "answer": -135,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0044": {
+        "answer": 1273,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0045": {
+        "answer": 79,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0047": {
+        "answer": 346,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0048": {
+        "answer": 770,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0049": {
+        "answer": 1209,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0050": {
+        "answer": 715,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0051": {
+        "answer": 288,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0052": {
+        "answer": 14,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0053": {
+        "answer": 76,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0054": {
+        "answer": 2389,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0055": {
+        "answer": 60,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0056": {
+        "answer": 89,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0057": {
+        "answer": 448,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0058": {
+        "answer": 60,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0059": {
+        "answer": 374,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0060": {
+        "answer": 1335,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0061": {
+        "answer": 550,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0062": {
+        "answer": 344,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0063": {
+        "answer": 72,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0065": {
+        "answer": 439,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0066": {
+        "answer": 10,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0067": {
+        "answer": 966,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0068": {
+        "answer": 53,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0069": {
+        "answer": 2241,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0070": {
+        "answer": 9,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0071": {
+        "answer": 160,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0072": {
+        "answer": 354,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0073": {
+        "answer": 93,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0075": {
+        "answer": 149,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0076": {
+        "answer": 2065,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0077": {
+        "answer": 1791,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0078": {
+        "answer": 320,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0079": {
+        "answer": 211,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0080": {
+        "answer": 953,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0081": {
+        "answer": 769,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0082": {
+        "answer": 270,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0084": {
+        "answer": 1080,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0085": {
+        "answer": 1235,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0086": {
+        "answer": 51,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0087": {
+        "answer": 546,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0088": {
+        "answer": 131,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0089": {
+        "answer": 35,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0090": {
+        "answer": 690,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0092": {
+        "answer": 1653,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0094": {
+        "answer": 455,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0095": {
+        "answer": 22,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0096": {
+        "answer": 1090,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0097": {
+        "answer": 168,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0099": {
+        "answer": 518,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0100": {
+        "answer": 433,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0101": {
+        "answer": 2272,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0102": {
+        "answer": 750,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0104": {
+        "answer": 456,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0105": {
+        "answer": 1103,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0106": {
+        "answer": 520,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0107": {
+        "answer": 630,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0108": {
+        "answer": 120,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0110": {
+        "answer": 215,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0111": {
+        "answer": 255,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0112": {
+        "answer": 98,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0113": {
+        "answer": 49,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0114": {
+        "answer": 701,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0115": {
+        "answer": 198,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0116": {
+        "answer": 124,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0117": {
+        "answer": 1257,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0118": {
+        "answer": 578,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0119": {
+        "answer": 202,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0120": {
+        "answer": 787,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0121": {
+        "answer": 112,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0122": {
+        "answer": 316,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0123": {
+        "answer": 870,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0126": {
+        "answer": 54,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0127": {
+        "answer": 256,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0128": {
+        "answer": 65,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0129": {
+        "answer": 634,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0131": {
+        "answer": null,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0132": {
+        "answer": 143,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0133": {
+        "answer": 364,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0136": {
+        "answer": 14,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0138": {
+        "answer": 72,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0139": {
+        "answer": 120,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0140": {
+        "answer": 73,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0142": {
+        "answer": 804,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0143": {
+        "answer": 74,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0144": {
+        "answer": 78,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0146": {
+        "answer": 288,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0147": {
+        "answer": 1671,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0148": {
+        "answer": 207,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0150": {
+        "answer": 186,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0151": {
+        "answer": 225,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0152": {
+        "answer": 108,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0153": {
+        "answer": 224,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0154": {
+        "answer": 1919,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0155": {
+        "answer": 865,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0157": {
+        "answer": 1156,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0158": {
+        "answer": 378,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0159": {
+        "answer": 161,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0160": {
+        "answer": 141,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0161": {
+        "answer": 109,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0163": {
+        "answer": 440,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0164": {
+        "answer": 112,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0165": {
+        "answer": 344,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0166": {
+        "answer": 154,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0167": {
+        "answer": 2224,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0168": {
+        "answer": 201,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0169": {
+        "answer": 1065,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0170": {
+        "answer": 776,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0171": {
+        "answer": 394,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0172": {
+        "answer": 2428,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0173": {
+        "answer": 368,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0174": {
+        "answer": 76,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0175": {
+        "answer": 138,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0176": {
+        "answer": 242,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0178": {
+        "answer": 67,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0179": {
+        "answer": 390,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0180": {
+        "answer": 1064,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0181": {
+        "answer": 55,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0182": {
+        "answer": 1294,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0183": {
+        "answer": 700,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0184": {
+        "answer": 476,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0185": {
+        "answer": 70,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0186": {
+        "answer": 1349,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0188": {
+        "answer": 25,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0190": {
+        "answer": 100,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0191": {
+        "answer": 224,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0192": {
+        "answer": 1307,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0193": {
+        "answer": 348,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0194": {
+        "answer": 228,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0195": {
+        "answer": 1408,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0198": {
+        "answer": 17,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0199": {
+        "answer": 1805,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0200": {
+        "answer": 82,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0201": {
+        "answer": 1026,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0203": {
+        "answer": 95,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0204": {
+        "answer": 3,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0205": {
+        "answer": 113,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0206": {
+        "answer": 522,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0207": {
+        "answer": 981,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0208": {
+        "answer": 14,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0209": {
+        "answer": 452,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0210": {
+        "answer": -102,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0211": {
+        "answer": 1176,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0212": {
+        "answer": 240,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0214": {
+        "answer": 404,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0216": {
+        "answer": 1719,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0218": {
+        "answer": 14,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0219": {
+        "answer": 43,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0220": {
+        "answer": 812,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0221": {
+        "answer": -11,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0222": {
+        "answer": 1013,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0223": {
+        "answer": 51,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0224": {
+        "answer": 1079,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0225": {
+        "answer": 61,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0227": {
+        "answer": 418,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0229": {
+        "answer": 49,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0230": {
+        "answer": 1036,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0231": {
+        "answer": 513,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0232": {
+        "answer": -18,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0233": {
+        "answer": 432,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0234": {
+        "answer": 163,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0235": {
+        "answer": 498,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0236": {
+        "answer": 1404,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0237": {
+        "answer": 167,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0239": {
+        "answer": 25,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0240": {
+        "answer": 1451,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0242": {
+        "answer": -39,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0243": {
+        "answer": 473,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0244": {
+        "answer": 96,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0245": {
+        "answer": 806,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0246": {
+        "answer": 205,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0247": {
+        "answer": 7,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0250": {
+        "answer": 180,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0251": {
+        "answer": 1380,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0252": {
+        "answer": 124,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0254": {
+        "answer": 229,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0255": {
+        "answer": 455,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0259": {
+        "answer": 62,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0261": {
+        "answer": 414,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0262": {
+        "answer": 148,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0263": {
+        "answer": 588,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0264": {
+        "answer": 25,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0265": {
+        "answer": 38,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0266": {
+        "answer": 293,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0267": {
+        "answer": 943,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0268": {
+        "answer": 768,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0269": {
+        "answer": 583,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0270": {
+        "answer": 102,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0271": {
+        "answer": 1003,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0272": {
+        "answer": 73,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0273": {
+        "answer": 237,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0274": {
+        "answer": 651,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0275": {
+        "answer": 0,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0276": {
+        "answer": -79,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0277": {
+        "answer": 1851,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0278": {
+        "answer": 285,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0280": {
+        "answer": 92,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0281": {
+        "answer": 15,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0282": {
+        "answer": 315,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0283": {
+        "answer": 11,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0284": {
+        "answer": 134,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0285": {
+        "answer": 512,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0286": {
+        "answer": 2106,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0287": {
+        "answer": -103,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0288": {
+        "answer": -71,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0289": {
+        "answer": 235,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0290": {
+        "answer": 156,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0291": {
+        "answer": 300,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0292": {
+        "answer": 1597,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0293": {
+        "answer": 1928,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0295": {
+        "answer": 272,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0296": {
+        "answer": 97,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0297": {
+        "answer": 174,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0298": {
+        "answer": 490,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0299": {
+        "answer": 1386,
+        "indices": [
+          0
+        ],
+        "early": false,
+        "correct": 1
+      }
+    },
+    "B": {
+      "q0001": {
+        "answer": 162,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0003": {
+        "answer": 103,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0004": {
+        "answer": 88,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0006": {
+        "answer": 1039,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0007": {
+        "answer": 948,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0008": {
+        "answer": 475,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0009": {
+        "answer": 1275,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0010": {
+        "answer": 116,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0011": {
+        "answer": 221,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0012": {
+        "answer": 259,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0013": {
+        "answer": 60,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0014": {
+        "answer": 42,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0015": {
+        "answer": 371,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0017": {
+        "answer": 266,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0018": {
+        "answer": 78,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0019": {
+        "answer": 598,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0020": {
+        "answer": 271,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0021": {
+        "answer": 4,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0022": {
+        "answer": 174,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0023": {
+        "answer": 117,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0024": {
+        "answer": 27,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0025": {
+        "answer": -555,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0026": {
+        "answer": 1440,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0027": {
+        "answer": 96,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0028": {
+        "answer": -312,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0029": {
+        "answer": 30,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0030": {
+        "answer": 1241,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0031": {
+        "answer": 36,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0033": {
+        "answer": 858,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0034": {
+        "answer": 180,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0036": {
+        "answer": 374,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0039": {
+        "answer": 291,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0040": {
+        "answer": 2019,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0041": {
+        "answer": 540,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0042": {
+        "answer": 570,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0043": {
+        "answer": -135,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0044": {
+        "answer": 1273,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0045": {
+        "answer": 79,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0047": {
+        "answer": 346,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0048": {
+        "answer": 770,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0049": {
+        "answer": 1199,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0050": {
+        "answer": 715,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0051": {
+        "answer": 288,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0052": {
+        "answer": 14,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0053": {
+        "answer": 76,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0054": {
+        "answer": 2389,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0055": {
+        "answer": 60,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0056": {
+        "answer": 49,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0057": {
+        "answer": 448,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0058": {
+        "answer": 60,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0059": {
+        "answer": 374,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0060": {
+        "answer": 1335,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0061": {
+        "answer": 550,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0062": {
+        "answer": 282,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0063": {
+        "answer": 72,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0065": {
+        "answer": 549,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0066": {
+        "answer": 10,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0067": {
+        "answer": 966,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0068": {
+        "answer": 53,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0069": {
+        "answer": 2241,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0070": {
+        "answer": 9,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0071": {
+        "answer": 160,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0072": {
+        "answer": 354,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0073": {
+        "answer": 93,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0075": {
+        "answer": 149,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0076": {
+        "answer": 2065,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0077": {
+        "answer": 1791,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0078": {
+        "answer": 320,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0079": {
+        "answer": 211,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0080": {
+        "answer": 928,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0081": {
+        "answer": 769,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0082": {
+        "answer": 270,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0084": {
+        "answer": 1080,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0085": {
+        "answer": 1235,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0086": {
+        "answer": 24,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0087": {
+        "answer": 546,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0088": {
+        "answer": 131,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0089": {
+        "answer": 35,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0090": {
+        "answer": 690,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0092": {
+        "answer": 1673,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0094": {
+        "answer": 455,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0095": {
+        "answer": 22,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0096": {
+        "answer": 1090,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0097": {
+        "answer": 168,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0099": {
+        "answer": 518,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0100": {
+        "answer": 1113,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0101": {
+        "answer": 2272,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0102": {
+        "answer": 750,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0104": {
+        "answer": 456,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0105": {
+        "answer": 1103,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0106": {
+        "answer": 520,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0107": {
+        "answer": 630,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0108": {
+        "answer": 120,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0110": {
+        "answer": 215,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0111": {
+        "answer": 255,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0112": {
+        "answer": 98,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0113": {
+        "answer": 5,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0114": {
+        "answer": 701,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0115": {
+        "answer": 198,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0116": {
+        "answer": 144,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0117": {
+        "answer": 1257,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0118": {
+        "answer": 354,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0119": {
+        "answer": 202,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0120": {
+        "answer": 787,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0121": {
+        "answer": 112,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0122": {
+        "answer": 316,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0123": {
+        "answer": 870,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0126": {
+        "answer": 54,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0127": {
+        "answer": 256,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0128": {
+        "answer": 65,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0129": {
+        "answer": 634,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0131": {
+        "answer": 91,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0132": {
+        "answer": 143,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0133": {
+        "answer": 364,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0136": {
+        "answer": 14,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0138": {
+        "answer": 72,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0139": {
+        "answer": 120,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0140": {
+        "answer": 229,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0142": {
+        "answer": 828,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0143": {
+        "answer": 74,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0144": {
+        "answer": 78,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0146": {
+        "answer": 288,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0147": {
+        "answer": 1671,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0148": {
+        "answer": 207,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0150": {
+        "answer": 186,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0151": {
+        "answer": 225,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0152": {
+        "answer": 108,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0153": {
+        "answer": 224,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0154": {
+        "answer": 1919,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0155": {
+        "answer": 865,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0157": {
+        "answer": 1156,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0158": {
+        "answer": 378,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0159": {
+        "answer": 161,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0160": {
+        "answer": 141,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0161": {
+        "answer": 47,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0163": {
+        "answer": 440,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0164": {
+        "answer": 112,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0165": {
+        "answer": 344,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0166": {
+        "answer": 160,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0167": {
+        "answer": 2204,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0168": {
+        "answer": 201,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0169": {
+        "answer": 1065,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0170": {
+        "answer": 776,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0171": {
+        "answer": 304,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0172": {
+        "answer": 2428,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0173": {
+        "answer": 368,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0174": {
+        "answer": 76,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0175": {
+        "answer": 138,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0176": {
+        "answer": 242,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0178": {
+        "answer": 67,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0179": {
+        "answer": 390,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0180": {
+        "answer": 1064,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0181": {
+        "answer": 55,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0182": {
+        "answer": 1294,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0183": {
+        "answer": 700,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0184": {
+        "answer": 476,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0185": {
+        "answer": 70,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0186": {
+        "answer": 1349,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0188": {
+        "answer": 25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0190": {
+        "answer": 100,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0191": {
+        "answer": 224,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0192": {
+        "answer": 1307,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0193": {
+        "answer": 348,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0194": {
+        "answer": 228,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0195": {
+        "answer": 1408,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0198": {
+        "answer": 17,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0199": {
+        "answer": 1805,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0200": {
+        "answer": 82,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0201": {
+        "answer": 1026,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0203": {
+        "answer": 272,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0204": {
+        "answer": 3,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0205": {
+        "answer": 113,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0206": {
+        "answer": 522,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0207": {
+        "answer": 131,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0208": {
+        "answer": 14,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0209": {
+        "answer": 452,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0210": {
+        "answer": -84,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0211": {
+        "answer": 745,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0212": {
+        "answer": 240,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0214": {
+        "answer": 404,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0216": {
+        "answer": 1619,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0218": {
+        "answer": 14,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0219": {
+        "answer": 53,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0220": {
+        "answer": 812,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0221": {
+        "answer": -66,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0222": {
+        "answer": 1009,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0223": {
+        "answer": 53,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0224": {
+        "answer": 1079,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0225": {
+        "answer": 20,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0227": {
+        "answer": 418,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0229": {
+        "answer": 49,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0230": {
+        "answer": 1036,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0231": {
+        "answer": 513,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0232": {
+        "answer": 30,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0233": {
+        "answer": 432,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0234": {
+        "answer": 163,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0235": {
+        "answer": 498,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0236": {
+        "answer": 1404,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0237": {
+        "answer": 167,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0239": {
+        "answer": 25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0240": {
+        "answer": 1451,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0242": {
+        "answer": -25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0243": {
+        "answer": 473,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0244": {
+        "answer": 96,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0245": {
+        "answer": 806,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0246": {
+        "answer": 115,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0247": {
+        "answer": 7,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0250": {
+        "answer": 180,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0251": {
+        "answer": 1380,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0252": {
+        "answer": 124,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0254": {
+        "answer": 229,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0255": {
+        "answer": 455,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0259": {
+        "answer": 98,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0261": {
+        "answer": 667,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0262": {
+        "answer": 148,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0263": {
+        "answer": 588,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0264": {
+        "answer": 3,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0265": {
+        "answer": 61,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0266": {
+        "answer": 293,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0267": {
+        "answer": 943,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0268": {
+        "answer": 768,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0269": {
+        "answer": 583,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0270": {
+        "answer": 110,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0271": {
+        "answer": 1003,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0272": {
+        "answer": 73,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0273": {
+        "answer": 237,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0274": {
+        "answer": 651,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0275": {
+        "answer": 0,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0276": {
+        "answer": -707,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0277": {
+        "answer": 1433,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0278": {
+        "answer": 285,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0280": {
+        "answer": 92,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0281": {
+        "answer": 15,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0282": {
+        "answer": 315,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0283": {
+        "answer": 501,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0284": {
+        "answer": 533,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0285": {
+        "answer": 512,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0286": {
+        "answer": 2106,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0287": {
+        "answer": 100,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0288": {
+        "answer": 27,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0289": {
+        "answer": 235,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0290": {
+        "answer": 156,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0291": {
+        "answer": 738,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0292": {
+        "answer": 1597,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0293": {
+        "answer": 1928,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0295": {
+        "answer": 272,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0296": {
+        "answer": 97,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0297": {
+        "answer": 174,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0298": {
+        "answer": 490,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0299": {
+        "answer": 1386,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      }
+    },
+    "C1": {
+      "q0001": {
+        "answer": 162,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0003": {
+        "answer": 103,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0004": {
+        "answer": 88,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0006": {
+        "answer": 1039,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0007": {
+        "answer": 948,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0008": {
+        "answer": 475,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0009": {
+        "answer": 1275,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0010": {
+        "answer": 116,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0011": {
+        "answer": 221,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0012": {
+        "answer": 259,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0013": {
+        "answer": 60,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0014": {
+        "answer": 42,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0015": {
+        "answer": 371,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0017": {
+        "answer": 266,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0018": {
+        "answer": 78,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0019": {
+        "answer": 598,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0020": {
+        "answer": 271,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0021": {
+        "answer": 4,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0022": {
+        "answer": 174,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0023": {
+        "answer": 117,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0024": {
+        "answer": 27,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0025": {
+        "answer": -555,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0026": {
+        "answer": 1440,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0027": {
+        "answer": 96,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0028": {
+        "answer": -312,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0029": {
+        "answer": 30,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0030": {
+        "answer": 1241,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0031": {
+        "answer": 36,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0033": {
+        "answer": 858,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0034": {
+        "answer": 180,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0036": {
+        "answer": 374,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0039": {
+        "answer": 291,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0040": {
+        "answer": 2019,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0041": {
+        "answer": 540,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0042": {
+        "answer": 570,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0043": {
+        "answer": -135,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0044": {
+        "answer": 1273,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0045": {
+        "answer": 79,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0047": {
+        "answer": 346,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0048": {
+        "answer": 770,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0049": {
+        "answer": 1199,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0050": {
+        "answer": 715,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0051": {
+        "answer": 288,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0052": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0053": {
+        "answer": 76,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0054": {
+        "answer": 2389,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0055": {
+        "answer": 60,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0056": {
+        "answer": 49,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0057": {
+        "answer": 448,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0058": {
+        "answer": 60,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0059": {
+        "answer": 374,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0060": {
+        "answer": 1335,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0061": {
+        "answer": 550,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0062": {
+        "answer": 282,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0063": {
+        "answer": 72,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0065": {
+        "answer": 549,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0066": {
+        "answer": 10,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0067": {
+        "answer": 966,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0068": {
+        "answer": 53,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0069": {
+        "answer": 2241,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0070": {
+        "answer": 9,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0071": {
+        "answer": 160,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0072": {
+        "answer": 354,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0073": {
+        "answer": 93,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0075": {
+        "answer": 149,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0076": {
+        "answer": 2065,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0077": {
+        "answer": 1791,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0078": {
+        "answer": 320,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0079": {
+        "answer": 211,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0080": {
+        "answer": 928,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0081": {
+        "answer": 769,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0082": {
+        "answer": 270,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0084": {
+        "answer": 1080,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0085": {
+        "answer": 1235,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0086": {
+        "answer": 24,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0087": {
+        "answer": 546,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0088": {
+        "answer": 131,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0089": {
+        "answer": 35,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0090": {
+        "answer": 690,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0092": {
+        "answer": 1673,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0094": {
+        "answer": 455,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0095": {
+        "answer": 22,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0096": {
+        "answer": 1090,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0097": {
+        "answer": 168,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0099": {
+        "answer": 518,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0100": {
+        "answer": 1113,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0101": {
+        "answer": 2272,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0102": {
+        "answer": 750,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0104": {
+        "answer": 456,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0105": {
+        "answer": 1103,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0106": {
+        "answer": 520,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0107": {
+        "answer": 630,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0108": {
+        "answer": 120,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0110": {
+        "answer": 215,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0111": {
+        "answer": 255,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0112": {
+        "answer": 98,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0113": {
+        "answer": 5,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0114": {
+        "answer": 701,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0115": {
+        "answer": 198,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0116": {
+        "answer": 144,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0117": {
+        "answer": 1257,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0118": {
+        "answer": 354,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0119": {
+        "answer": 202,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0120": {
+        "answer": 787,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0121": {
+        "answer": 112,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0122": {
+        "answer": 316,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0123": {
+        "answer": 870,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0126": {
+        "answer": 54,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0127": {
+        "answer": 256,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0128": {
+        "answer": 65,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0129": {
+        "answer": 634,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0131": {
+        "answer": 91,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0132": {
+        "answer": 143,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0133": {
+        "answer": 364,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0136": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0138": {
+        "answer": 72,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0139": {
+        "answer": 120,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0140": {
+        "answer": 229,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0142": {
+        "answer": 828,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0143": {
+        "answer": 74,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0144": {
+        "answer": 78,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0146": {
+        "answer": 288,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0147": {
+        "answer": 1671,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0148": {
+        "answer": 207,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0150": {
+        "answer": 186,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0151": {
+        "answer": 225,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0152": {
+        "answer": 108,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0153": {
+        "answer": 224,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0154": {
+        "answer": 1919,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0155": {
+        "answer": 865,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0157": {
+        "answer": 1156,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0158": {
+        "answer": 378,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0159": {
+        "answer": 161,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0160": {
+        "answer": 141,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0161": {
+        "answer": 47,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0163": {
+        "answer": 440,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0164": {
+        "answer": 112,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0165": {
+        "answer": 344,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0166": {
+        "answer": 160,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0167": {
+        "answer": 2204,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0168": {
+        "answer": 201,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0169": {
+        "answer": 1065,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0170": {
+        "answer": 776,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0171": {
+        "answer": 304,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0172": {
+        "answer": 2428,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0173": {
+        "answer": 368,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0174": {
+        "answer": 76,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0175": {
+        "answer": 138,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0176": {
+        "answer": 242,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0178": {
+        "answer": 67,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0179": {
+        "answer": 390,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0180": {
+        "answer": 1064,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0181": {
+        "answer": 55,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0182": {
+        "answer": 1294,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0183": {
+        "answer": 700,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0184": {
+        "answer": 476,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0185": {
+        "answer": 70,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0186": {
+        "answer": 1349,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0188": {
+        "answer": 25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0190": {
+        "answer": 100,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0191": {
+        "answer": 224,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0192": {
+        "answer": 1307,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0193": {
+        "answer": 348,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0194": {
+        "answer": 228,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0195": {
+        "answer": 1408,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0198": {
+        "answer": 17,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0199": {
+        "answer": 1805,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0200": {
+        "answer": 82,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0201": {
+        "answer": 1026,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0203": {
+        "answer": 272,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0204": {
+        "answer": 3,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0205": {
+        "answer": 113,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0206": {
+        "answer": 522,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0207": {
+        "answer": 131,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0208": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0209": {
+        "answer": 452,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0210": {
+        "answer": -84,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0211": {
+        "answer": 745,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0212": {
+        "answer": 240,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0214": {
+        "answer": 404,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0216": {
+        "answer": 1619,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0218": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0219": {
+        "answer": 53,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0220": {
+        "answer": 812,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0221": {
+        "answer": -66,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0222": {
+        "answer": 1009,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0223": {
+        "answer": 53,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0224": {
+        "answer": 1079,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0225": {
+        "answer": 20,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0227": {
+        "answer": 418,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0229": {
+        "answer": 49,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0230": {
+        "answer": 1036,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0231": {
+        "answer": 513,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0232": {
+        "answer": 30,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0233": {
+        "answer": 432,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0234": {
+        "answer": 163,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0235": {
+        "answer": 498,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0236": {
+        "answer": 1404,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0237": {
+        "answer": 167,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0239": {
+        "answer": 25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0240": {
+        "answer": 1451,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0242": {
+        "answer": -25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0243": {
+        "answer": 473,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0244": {
+        "answer": 96,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0245": {
+        "answer": 806,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0246": {
+        "answer": 115,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0247": {
+        "answer": 7,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0250": {
+        "answer": 180,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0251": {
+        "answer": 1380,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0252": {
+        "answer": 124,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0254": {
+        "answer": 229,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0255": {
+        "answer": 455,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0259": {
+        "answer": 98,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0261": {
+        "answer": 667,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0262": {
+        "answer": 148,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0263": {
+        "answer": 588,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0264": {
+        "answer": 3,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0265": {
+        "answer": 61,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0266": {
+        "answer": 293,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0267": {
+        "answer": 943,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0268": {
+        "answer": 768,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0269": {
+        "answer": 583,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0270": {
+        "answer": 110,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0271": {
+        "answer": 1003,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0272": {
+        "answer": 73,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0273": {
+        "answer": 237,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0274": {
+        "answer": 651,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0275": {
+        "answer": 0,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0276": {
+        "answer": -707,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0277": {
+        "answer": 1433,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0278": {
+        "answer": 285,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0280": {
+        "answer": 92,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0281": {
+        "answer": 15,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0282": {
+        "answer": 315,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0283": {
+        "answer": 501,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0284": {
+        "answer": 533,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0285": {
+        "answer": 512,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0286": {
+        "answer": 2106,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0287": {
+        "answer": 100,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0288": {
+        "answer": 27,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0289": {
+        "answer": 235,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0290": {
+        "answer": 156,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0291": {
+        "answer": 738,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0292": {
+        "answer": 1597,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0293": {
+        "answer": 1928,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0295": {
+        "answer": 272,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0296": {
+        "answer": 97,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0297": {
+        "answer": 174,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0298": {
+        "answer": 490,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0299": {
+        "answer": 1386,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      }
+    },
+    "C2": {
+      "q0001": {
+        "answer": 162,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0003": {
+        "answer": 103,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0004": {
+        "answer": 88,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0006": {
+        "answer": 1039,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0007": {
+        "answer": 948,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0008": {
+        "answer": 475,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0009": {
+        "answer": 1275,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0010": {
+        "answer": 116,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0011": {
+        "answer": 221,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0012": {
+        "answer": 259,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0013": {
+        "answer": 60,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0014": {
+        "answer": 42,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0015": {
+        "answer": 371,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0017": {
+        "answer": 266,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0018": {
+        "answer": 78,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0019": {
+        "answer": 598,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0020": {
+        "answer": 271,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0021": {
+        "answer": 4,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0022": {
+        "answer": 174,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0023": {
+        "answer": 117,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0024": {
+        "answer": 27,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0025": {
+        "answer": -555,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0026": {
+        "answer": 1440,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0027": {
+        "answer": 96,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0028": {
+        "answer": -312,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0029": {
+        "answer": 30,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0030": {
+        "answer": 1241,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0031": {
+        "answer": 36,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0033": {
+        "answer": 858,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0034": {
+        "answer": 180,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0036": {
+        "answer": 374,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0039": {
+        "answer": 291,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0040": {
+        "answer": 2019,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0041": {
+        "answer": 540,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0042": {
+        "answer": 570,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0043": {
+        "answer": -135,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0044": {
+        "answer": 1273,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0045": {
+        "answer": 79,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0047": {
+        "answer": 346,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0048": {
+        "answer": 770,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0049": {
+        "answer": 1199,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0050": {
+        "answer": 715,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0051": {
+        "answer": 288,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0052": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0053": {
+        "answer": 76,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0054": {
+        "answer": 2289,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0055": {
+        "answer": 60,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0056": {
+        "answer": 49,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0057": {
+        "answer": 448,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0058": {
+        "answer": 60,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0059": {
+        "answer": 374,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0060": {
+        "answer": 1335,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0061": {
+        "answer": 550,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0062": {
+        "answer": 282,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0063": {
+        "answer": 72,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0065": {
+        "answer": 549,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0066": {
+        "answer": 10,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0067": {
+        "answer": 966,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0068": {
+        "answer": 53,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0069": {
+        "answer": 2241,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0070": {
+        "answer": 9,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0071": {
+        "answer": 160,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0072": {
+        "answer": 354,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0073": {
+        "answer": 93,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0075": {
+        "answer": 149,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0076": {
+        "answer": 2065,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0077": {
+        "answer": 1791,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0078": {
+        "answer": 320,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0079": {
+        "answer": 211,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0080": {
+        "answer": 928,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0081": {
+        "answer": 769,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0082": {
+        "answer": 270,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0084": {
+        "answer": 1080,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0085": {
+        "answer": 1235,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0086": {
+        "answer": 24,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0087": {
+        "answer": 546,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0088": {
+        "answer": 131,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0089": {
+        "answer": 35,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0090": {
+        "answer": 690,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0092": {
+        "answer": 1673,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0094": {
+        "answer": 455,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0095": {
+        "answer": 22,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0096": {
+        "answer": 1090,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0097": {
+        "answer": 168,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0099": {
+        "answer": 518,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0100": {
+        "answer": 1113,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0101": {
+        "answer": 2272,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0102": {
+        "answer": 750,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0104": {
+        "answer": 456,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0105": {
+        "answer": 1103,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0106": {
+        "answer": 520,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0107": {
+        "answer": 630,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0108": {
+        "answer": 120,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0110": {
+        "answer": 215,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0111": {
+        "answer": 255,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0112": {
+        "answer": 98,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0113": {
+        "answer": 49,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0114": {
+        "answer": 701,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0115": {
+        "answer": 198,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0116": {
+        "answer": 144,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0117": {
+        "answer": 1257,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0118": {
+        "answer": 354,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0119": {
+        "answer": 202,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0120": {
+        "answer": 787,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0121": {
+        "answer": 112,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0122": {
+        "answer": 316,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0123": {
+        "answer": 870,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0126": {
+        "answer": 54,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0127": {
+        "answer": 256,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0128": {
+        "answer": 65,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0129": {
+        "answer": 634,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0131": {
+        "answer": 91,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0132": {
+        "answer": 143,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0133": {
+        "answer": 364,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0136": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0138": {
+        "answer": 72,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0139": {
+        "answer": 120,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0140": {
+        "answer": 229,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0142": {
+        "answer": 828,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0143": {
+        "answer": 74,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0144": {
+        "answer": 78,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0146": {
+        "answer": 288,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0147": {
+        "answer": 1671,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0148": {
+        "answer": 207,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0150": {
+        "answer": 186,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0151": {
+        "answer": 225,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0152": {
+        "answer": 108,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0153": {
+        "answer": 224,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0154": {
+        "answer": 1919,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0155": {
+        "answer": 865,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0157": {
+        "answer": 1156,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0158": {
+        "answer": 378,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0159": {
+        "answer": 161,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0160": {
+        "answer": 141,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0161": {
+        "answer": 47,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0163": {
+        "answer": 440,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0164": {
+        "answer": 112,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0165": {
+        "answer": 344,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0166": {
+        "answer": 160,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0167": {
+        "answer": 2204,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0168": {
+        "answer": 201,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0169": {
+        "answer": 1065,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0170": {
+        "answer": 776,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0171": {
+        "answer": 304,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0172": {
+        "answer": 2428,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0173": {
+        "answer": 368,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0174": {
+        "answer": 76,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0175": {
+        "answer": 138,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0176": {
+        "answer": 242,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0178": {
+        "answer": 214,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0179": {
+        "answer": 390,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0180": {
+        "answer": 1064,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0181": {
+        "answer": 55,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0182": {
+        "answer": 1294,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0183": {
+        "answer": 700,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0184": {
+        "answer": 476,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0185": {
+        "answer": 70,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0186": {
+        "answer": 1349,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0188": {
+        "answer": 25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0190": {
+        "answer": 100,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0191": {
+        "answer": 224,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0192": {
+        "answer": 1307,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0193": {
+        "answer": 348,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0194": {
+        "answer": 228,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0195": {
+        "answer": 1408,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0198": {
+        "answer": 17,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0199": {
+        "answer": 1805,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0200": {
+        "answer": 82,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0201": {
+        "answer": 1026,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0203": {
+        "answer": 272,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0204": {
+        "answer": 3,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0205": {
+        "answer": 113,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0206": {
+        "answer": 522,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0207": {
+        "answer": 131,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0208": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0209": {
+        "answer": 452,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0210": {
+        "answer": -84,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0211": {
+        "answer": 745,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0212": {
+        "answer": 240,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0214": {
+        "answer": 404,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0216": {
+        "answer": 1619,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0218": {
+        "answer": 14,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0219": {
+        "answer": 53,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0220": {
+        "answer": 812,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0221": {
+        "answer": -66,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0222": {
+        "answer": 1009,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0223": {
+        "answer": 53,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0224": {
+        "answer": 1079,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0225": {
+        "answer": 20,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0227": {
+        "answer": 418,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0229": {
+        "answer": 49,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0230": {
+        "answer": 1036,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0231": {
+        "answer": 513,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0232": {
+        "answer": 30,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0233": {
+        "answer": 432,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0234": {
+        "answer": 163,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0235": {
+        "answer": 498,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0236": {
+        "answer": 1404,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0237": {
+        "answer": 167,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0239": {
+        "answer": 25,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0240": {
+        "answer": 1451,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0242": {
+        "answer": -25,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0243": {
+        "answer": 473,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0244": {
+        "answer": 96,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0245": {
+        "answer": 806,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0246": {
+        "answer": 115,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0247": {
+        "answer": 7,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0250": {
+        "answer": 180,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0251": {
+        "answer": 1380,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0252": {
+        "answer": 124,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0254": {
+        "answer": 229,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0255": {
+        "answer": 455,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0259": {
+        "answer": 98,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0261": {
+        "answer": 667,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0262": {
+        "answer": 148,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0263": {
+        "answer": 588,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0264": {
+        "answer": 3,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0265": {
+        "answer": 61,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0266": {
+        "answer": 293,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0267": {
+        "answer": 943,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0268": {
+        "answer": 768,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0269": {
+        "answer": 583,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0270": {
+        "answer": 110,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0271": {
+        "answer": 1003,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0272": {
+        "answer": 73,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0273": {
+        "answer": 237,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0274": {
+        "answer": 651,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0275": {
+        "answer": 0,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0276": {
+        "answer": -707,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0277": {
+        "answer": 1433,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0278": {
+        "answer": 285,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0280": {
+        "answer": 92,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0281": {
+        "answer": 15,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0282": {
+        "answer": 315,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0283": {
+        "answer": 501,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0284": {
+        "answer": 533,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0285": {
+        "answer": 512,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0286": {
+        "answer": 2106,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0287": {
+        "answer": 100,
+        "indices": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "early": false,
+        "correct": 0
+      },
+      "q0288": {
+        "answer": 27,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0289": {
+        "answer": 235,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0290": {
+        "answer": 156,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0291": {
+        "answer": 738,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0292": {
+        "answer": 1597,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 0
+      },
+      "q0293": {
+        "answer": 1928,
+        "indices": [
+          1,
+          2,
+          3
+        ],
+        "early": false,
+        "correct": 1
+      },
+      "q0295": {
+        "answer": 272,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0296": {
+        "answer": 97,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0297": {
+        "answer": 174,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0298": {
+        "answer": 490,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      },
+      "q0299": {
+        "answer": 1386,
+        "indices": [
+          1,
+          2
+        ],
+        "early": true,
+        "correct": 1
+      }
+    }
+  }
+}

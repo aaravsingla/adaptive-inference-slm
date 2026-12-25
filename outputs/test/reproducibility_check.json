@@ -1,0 +1,148 @@
+{
+  "description": "Regenerated 4 test questions (all 5 outputs each) in a new process on the same machine with configs/final.yaml and compared with outputs/test/generations.jsonl.",
+  "created_utc": "2026-10-09T11:15:06+00:00",
+  "n_outputs": 20,
+  "n_identical": 20,
+  "rows": [
+    {
+      "question_id": "q0006",
+      "sample_index": 0,
+      "seed": null,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0006",
+      "sample_index": 1,
+      "seed": 834291573,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0006",
+      "sample_index": 2,
+      "seed": 2116000500,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0006",
+      "sample_index": 3,
+      "seed": 886026532,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0006",
+      "sample_index": 4,
+      "seed": 1422634,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0045",
+      "sample_index": 0,
+      "seed": null,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0045",
+      "sample_index": 1,
+      "seed": 969569743,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0045",
+      "sample_index": 2,
+      "seed": 1337653953,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0045",
+      "sample_index": 3,
+      "seed": 145658038,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0045",
+      "sample_index": 4,
+      "seed": 198428581,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0025",
+      "sample_index": 0,
+      "seed": null,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0025",
+      "sample_index": 1,
+      "seed": 878986358,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0025",
+      "sample_index": 2,
+      "seed": 699572627,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0025",
+      "sample_index": 3,
+      "seed": 1601109455,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0025",
+      "sample_index": 4,
+      "seed": 1459549677,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0188",
+      "sample_index": 0,
+      "seed": null,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0188",
+      "sample_index": 1,
+      "seed": 302838377,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0188",
+      "sample_index": 2,
+      "seed": 1073228504,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0188",
+      "sample_index": 3,
+      "seed": 518622187,
+      "identical_text": true,
+      "identical_token_count": true
+    },
+    {
+      "question_id": "q0188",
+      "sample_index": 4,
+      "seed": 740863917,
+      "identical_text": true,
+      "identical_token_count": true
+    }
+  ]
+}

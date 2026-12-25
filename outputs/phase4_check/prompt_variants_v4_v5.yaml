@@ -1,0 +1,27 @@
+v4_working_first:
+  system: "You are a careful assistant that solves arithmetic problems."
+  user_template: |-
+    Solve the problem below. First show your working as a few short calculation lines in plain text (one calculation per line, no LaTeX, no extra explanation). Then write a last line of exactly this form:
+    Final answer: <integer>
+
+    Example:
+    Problem: Sam has 15 apples and buys 4 bags with 6 apples in each bag. How many apples does Sam have now?
+    4 * 6 = 24
+    15 + 24 = 39
+    Final answer: 39
+
+    Problem: {question}
+v5_working_label:
+  system: "You are a careful assistant that solves arithmetic problems."
+  user_template: |-
+    Solve the problem below. Write "Working:" followed by a few short calculation lines in plain text (one calculation per line, no LaTeX, no extra explanation). Then write a last line of exactly this form:
+    Final answer: <integer>
+
+    Example:
+    Problem: Sam has 15 apples and buys 4 bags with 6 apples in each bag. How many apples does Sam have now?
+    Working:
+    4 * 6 = 24
+    15 + 24 = 39
+    Final answer: 39
+
+    Problem: {question}

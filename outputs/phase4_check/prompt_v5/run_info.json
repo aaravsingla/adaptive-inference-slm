@@ -1,0 +1,64 @@
+{
+  "sessions": [
+    {
+      "finished_utc": "2026-10-09T10:45:33+00:00",
+      "questions_generated": 5,
+      "generation_wall_time_s": 22.39,
+      "model_load": {
+        "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+        "dtype": "torch.float16",
+        "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "load_time_s": 3.371,
+        "gpu_mem_after_load_mb": 950.2,
+        "generation_config_eos_token_id": [
+          151645,
+          151643
+        ]
+      },
+      "peak_gpu_mem_allocated_mb": 969.0,
+      "peak_gpu_mem_reserved_mb": 1022.0
+    }
+  ],
+  "config_file": "configs\\default.yaml",
+  "config": {
+    "model": {
+      "name": "Qwen/Qwen2.5-0.5B-Instruct",
+      "dtype": "float16",
+      "device": "cuda"
+    },
+    "prompt": {
+      "system": "You are a careful assistant that solves arithmetic problems.",
+      "user_template": "Solve the problem below. Write \"Working:\" followed by a few short calculation lines in plain text (one calculation per line, no LaTeX, no extra explanation). Then write a last line of exactly this form:\nFinal answer: <integer>\n\nExample:\nProblem: Sam has 15 apples and buys 4 bags with 6 apples in each bag. How many apples does Sam have now?\nWorking:\n4 * 6 = 24\n15 + 24 = 39\nFinal answer: 39\n\nProblem: {question}"
+    },
+    "generation": {
+      "max_new_tokens": 96,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "num_sampled": 4,
+      "base_seed": 1234
+    },
+    "dataset": {
+      "generation_seed": 20261009,
+      "n_validation": 50,
+      "n_test": 250
+    },
+    "evaluation": {
+      "bootstrap_resamples": 10000,
+      "bootstrap_seed": 0
+    }
+  },
+  "base_seed": 1234,
+  "smoke_test": false,
+  "split": "validation",
+  "strategies": [
+    "A",
+    "B",
+    "C1",
+    "C2"
+  ],
+  "n_questions": 5,
+  "python": "3.11.9",
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "transformers": "5.19.0"
+}

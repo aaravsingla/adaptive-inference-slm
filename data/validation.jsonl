@@ -1,0 +1,50 @@
+{"id": "q0002", "question": "A box holds 8 pencils. A teacher buys 9 boxes and gives away 31 pencils. How many pencils does the teacher have left?", "reference_answer": 41, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0005", "question": "What is 766 - 651 + 682?", "reference_answer": 797, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0016", "question": "A hall has 12 rows of chairs with 22 chairs in each row. 28 chairs are broken. How many chairs are not broken?", "reference_answer": 236, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0032", "question": "A box holds 20 pencils. A teacher buys 11 boxes and gives away 125 pencils. How many pencils does the teacher have left?", "reference_answer": 95, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0035", "question": "What is 837 + 798 - 981?", "reference_answer": 654, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0037", "question": "Nora has 35 marbles. Nora buys 9 bags with 3 marbles in each bag. How many marbles does Nora have now?", "reference_answer": 62, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0038", "question": "What is 21 + 15 * (9 + 7)?", "reference_answer": 261, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0046", "question": "What is 338 + 993 + 464?", "reference_answer": 1795, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0064", "question": "What is 583 + 957 - 757?", "reference_answer": 783, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0074", "question": "What is (60 + 38) * 19?", "reference_answer": 1862, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0083", "question": "What is 11 * (35 - 15)?", "reference_answer": 220, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0091", "question": "What is 12 * 19?", "reference_answer": 228, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0093", "question": "What is 14 * 45?", "reference_answer": 630, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0098", "question": "What is 306 + 561 - 541?", "reference_answer": 326, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0103", "question": "Dina reads 87 pages on Monday and twice as many pages on Tuesday. How many pages does Dina read in total on the two days?", "reference_answer": 261, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0109", "question": "What is 930 + 691 - 507?", "reference_answer": 1114, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0124", "question": "What is 4 * (49 - 6)?", "reference_answer": 172, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0125", "question": "What is (53 - 5) * (20 + 17)?", "reference_answer": 1776, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0130", "question": "A bus has 60 passengers. At the first stop, 11 passengers get off and 36 passengers get on. How many passengers are on the bus now?", "reference_answer": 85, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0134", "question": "What is 780 - 764 + 648?", "reference_answer": 664, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0135", "question": "What is (11 + 15) * 18?", "reference_answer": 468, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0137", "question": "What is 105 - 486 + 930?", "reference_answer": 549, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0141", "question": "Hana has 30 marbles. Hana buys 4 bags with 12 marbles in each bag. How many marbles does Hana have now?", "reference_answer": 78, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0145", "question": "What is 293 + 599 + 521?", "reference_answer": 1413, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0149", "question": "What is (50 + 32) * 13 - 35?", "reference_answer": 1031, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0156", "question": "What is 4 * 97?", "reference_answer": 388, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0162", "question": "What is 7 * 18?", "reference_answer": 126, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0177", "question": "What is 13 * 98?", "reference_answer": 1274, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0187", "question": "What is 32 * 9?", "reference_answer": 288, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0189", "question": "A box holds 12 pencils. A teacher buys 10 boxes and gives away 1 pencils. How many pencils does the teacher have left?", "reference_answer": 119, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0196", "question": "What is 538 + 621 + 790?", "reference_answer": 1949, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0197", "question": "What is (31 + 31) * 17 - 50?", "reference_answer": 1004, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0202", "question": "What is 15 * 92?", "reference_answer": 1380, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0213", "question": "A box holds 21 pencils. A teacher buys 4 boxes and gives away 51 pencils. How many pencils does the teacher have left?", "reference_answer": 33, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0215", "question": "Each ticket costs 16 dollars. A group buys 9 tickets and pays with 224 dollars. How many dollars of change does the group get?", "reference_answer": 80, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0217", "question": "What is 51 * 3?", "reference_answer": 153, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0226", "question": "What is (30 + 60) * 3?", "reference_answer": 270, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0228", "question": "What is 403 + 881 + 735?", "reference_answer": 2019, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0238", "question": "What is 957 - 572 + 242?", "reference_answer": 627, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0241", "question": "What is 9 * 47?", "reference_answer": 423, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0248", "question": "What is 26 * 3?", "reference_answer": 78, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0249", "question": "What is 6 * (26 - 3)?", "reference_answer": 138, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0253", "question": "A library had 354 books. It received 95 new books and then lent out 113 books. How many books are in the library now?", "reference_answer": 336, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0256", "question": "What is 647 + 498 - 742?", "reference_answer": 403, "category": "add_sub", "split": "validation", "generation_seed": 20261009}
+{"id": "q0257", "question": "What is (37 + 60) * 12 - 32?", "reference_answer": 1132, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0258", "question": "What is 12 * 7?", "reference_answer": 84, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0260", "question": "What is 15 * (59 - 12)?", "reference_answer": 705, "category": "parentheses", "split": "validation", "generation_seed": 20261009}
+{"id": "q0279", "question": "A box holds 17 pencils. A teacher buys 9 boxes and gives away 36 pencils. How many pencils does the teacher have left?", "reference_answer": 117, "category": "word_problem", "split": "validation", "generation_seed": 20261009}
+{"id": "q0294", "question": "What is 19 * 89?", "reference_answer": 1691, "category": "multiplication", "split": "validation", "generation_seed": 20261009}
+{"id": "q0300", "question": "What is 24 * 4?", "reference_answer": 96, "category": "multiplication", "split": "validation", "generation_seed": 20261009}

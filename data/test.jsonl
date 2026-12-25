@@ -1,0 +1,250 @@
+{"id": "q0001", "question": "What is 19 + 11 * (10 + 3)?", "reference_answer": 162, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0003", "question": "What is (14 * 6) - (18 - 37)?", "reference_answer": 103, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0004", "question": "A bus has 50 passengers. At the first stop, 36 passengers get off and 34 passengers get on. How many passengers are on the bus now?", "reference_answer": 48, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0006", "question": "What is 702 + 652 - 325?", "reference_answer": 1029, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0007", "question": "What is (22 + 60) * 12 - 36?", "reference_answer": 948, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0008", "question": "What is (54 + 41) * 5?", "reference_answer": 475, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0009", "question": "What is 612 - 330 + 993?", "reference_answer": 1275, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0010", "question": "Eli earns 30 dollars per day for 6 days and then spends 64 dollars. How many dollars does Eli have left?", "reference_answer": 116, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0011", "question": "What is 45 + 8 * (17 + 5)?", "reference_answer": 221, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0012", "question": "What is 622 - 129 - 234?", "reference_answer": 259, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0013", "question": "Priya has 20 marbles. Priya buys 5 bags with 8 marbles in each bag. How many marbles does Priya have now?", "reference_answer": 60, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0014", "question": "A hall has 13 rows of chairs with 10 chairs in each row. 88 chairs are broken. How many chairs are not broken?", "reference_answer": 42, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0015", "question": "What is (57 - 4) * (3 + 4)?", "reference_answer": 371, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0017", "question": "What is 961 - 149 - 546?", "reference_answer": 266, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0018", "question": "Each ticket costs 17 dollars. A group buys 2 tickets and pays with 112 dollars. How many dollars of change does the group get?", "reference_answer": 78, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0019", "question": "What is (37 - 14) * (13 + 13)?", "reference_answer": 598, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0020", "question": "What is 31 + 20 * (6 + 6)?", "reference_answer": 271, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0021", "question": "Farah earns 39 dollars per day for 4 days and then spends 152 dollars. How many dollars does Farah have left?", "reference_answer": 4, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0022", "question": "Rosa reads 58 pages on Monday and twice as many pages on Tuesday. How many pages does Rosa read in total on the two days?", "reference_answer": 174, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0023", "question": "What is (52 + 26) * 2 - 39?", "reference_answer": 117, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0024", "question": "What is 47 - (8 + 2) * 2?", "reference_answer": 27, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0025", "question": "Each ticket costs 6 dollars. A group buys 6 tickets and pays with 111 dollars. How many dollars of change does the group get?", "reference_answer": 75, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0026", "question": "What is 18 * 80?", "reference_answer": 1440, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0027", "question": "What is 32 * 3?", "reference_answer": 96, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0028", "question": "What is 278 - 932 + 980?", "reference_answer": 326, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0029", "question": "Each ticket costs 13 dollars. A group buys 6 tickets and pays with 108 dollars. How many dollars of change does the group get?", "reference_answer": 30, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0030", "question": "What is 17 * 73?", "reference_answer": 1241, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0031", "question": "Rosa has 6 marbles. Rosa buys 3 bags with 10 marbles in each bag. How many marbles does Rosa have now?", "reference_answer": 36, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0033", "question": "What is 11 * 78?", "reference_answer": 858, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0034", "question": "What is 3 * 60?", "reference_answer": 180, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0036", "question": "What is 11 * 34?", "reference_answer": 374, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0039", "question": "What is (40 + 57) * 3?", "reference_answer": 291, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0040", "question": "What is 658 + 745 + 616?", "reference_answer": 2019, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0041", "question": "What is 45 * 12?", "reference_answer": 540, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0042", "question": "What is 15 * 38?", "reference_answer": 570, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0043", "question": "What is 398 - 934 + 669?", "reference_answer": 133, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0044", "question": "What is 19 * 67?", "reference_answer": 1273, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0045", "question": "A library had 332 books. It received 130 new books and then lent out 253 books. How many books are in the library now?", "reference_answer": 209, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0047", "question": "What is 26 + 16 * (9 + 11)?", "reference_answer": 346, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0048", "question": "What is 70 * 11?", "reference_answer": 770, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0049", "question": "What is 13 * 93?", "reference_answer": 1209, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0050", "question": "What is (34 + 21) * 13?", "reference_answer": 715, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0051", "question": "What is (22 + 50) * 4?", "reference_answer": 288, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0052", "question": "What is 42 - (7 + 7) * 2?", "reference_answer": 14, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0053", "question": "What is 518 - 193 - 249?", "reference_answer": 76, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0054", "question": "What is 953 + 708 + 628?", "reference_answer": 2289, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0055", "question": "A library had 183 books. It received 88 new books and then lent out 123 books. How many books are in the library now?", "reference_answer": 148, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0056", "question": "A library had 212 books. It received 140 new books and then lent out 303 books. How many books are in the library now?", "reference_answer": 49, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0057", "question": "What is 16 * 28?", "reference_answer": 448, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0058", "question": "What is (15 - 13) * (15 + 15)?", "reference_answer": 60, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0059", "question": "What is 154 + 856 - 636?", "reference_answer": 374, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0060", "question": "What is 971 + 759 - 395?", "reference_answer": 1335, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0061", "question": "What is 10 * (60 - 5)?", "reference_answer": 550, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0062", "question": "What is 579 - 666 + 269?", "reference_answer": 182, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0063", "question": "A library had 237 books. It received 54 new books and then lent out 165 books. How many books are in the library now?", "reference_answer": 126, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0065", "question": "What is 738 + 110 - 409?", "reference_answer": 439, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0066", "question": "A box holds 18 pencils. A teacher buys 7 boxes and gives away 8 pencils. How many pencils does the teacher have left?", "reference_answer": 118, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0067", "question": "What is (49 - 3) * (7 + 14)?", "reference_answer": 966, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0068", "question": "A bus has 42 passengers. At the first stop, 29 passengers get off and 40 passengers get on. How many passengers are on the bus now?", "reference_answer": 53, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0069", "question": "What is 821 + 856 + 564?", "reference_answer": 2241, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0070", "question": "What is 47 - (12 + 7) * 2?", "reference_answer": 9, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0071", "question": "What is 40 * 4?", "reference_answer": 160, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0072", "question": "What is 6 * 59?", "reference_answer": 354, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0073", "question": "Each ticket costs 5 dollars. A group buys 8 tickets and pays with 133 dollars. How many dollars of change does the group get?", "reference_answer": 93, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0075", "question": "A bus has 69 passengers. At the first stop, 15 passengers get off and 36 passengers get on. How many passengers are on the bus now?", "reference_answer": 90, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0076", "question": "What is 966 + 576 + 523?", "reference_answer": 2065, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0077", "question": "What is 226 + 617 + 948?", "reference_answer": 1791, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0078", "question": "What is 4 * 80?", "reference_answer": 320, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0079", "question": "A hall has 18 rows of chairs with 14 chairs in each row. 41 chairs are broken. How many chairs are not broken?", "reference_answer": 211, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0080", "question": "What is (56 + 19) * 13 - 47?", "reference_answer": 928, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0081", "question": "What is 400 - 334 + 703?", "reference_answer": 769, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0082", "question": "What is 18 * 15?", "reference_answer": 270, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0084", "question": "What is (16 + 44) * 18?", "reference_answer": 1080, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0085", "question": "What is 65 * 19?", "reference_answer": 1235, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0086", "question": "A bus has 20 passengers. At the first stop, 4 passengers get off and 35 passengers get on. How many passengers are on the bus now?", "reference_answer": 51, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0087", "question": "What is 6 * 91?", "reference_answer": 546, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0088", "question": "Gabe has 35 marbles. Gabe buys 8 bags with 12 marbles in each bag. How many marbles does Gabe have now?", "reference_answer": 131, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0089", "question": "Jia earns 39 dollars per day for 4 days and then spends 121 dollars. How many dollars does Jia have left?", "reference_answer": 35, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0090", "question": "What is 69 * 10?", "reference_answer": 690, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0092", "question": "What is 19 * 87?", "reference_answer": 1653, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0094", "question": "What is 91 * 5?", "reference_answer": 455, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0095", "question": "What is (3 * 20) - (51 - 13)?", "reference_answer": 22, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0096", "question": "What is 953 - 174 + 721?", "reference_answer": 1500, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0097", "question": "What is 8 * 21?", "reference_answer": 168, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0099", "question": "What is 14 * (53 - 16)?", "reference_answer": 518, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0100", "question": "What is 604 - 551 + 980?", "reference_answer": 1033, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0101", "question": "What is 676 + 677 + 919?", "reference_answer": 2272, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0102", "question": "What is 10 * 75?", "reference_answer": 750, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0104", "question": "What is 6 * 76?", "reference_answer": 456, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0105", "question": "What is 346 + 630 + 127?", "reference_answer": 1103, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0106", "question": "What is (34 - 8) * (9 + 11)?", "reference_answer": 520, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0107", "question": "What is 18 * 35?", "reference_answer": 630, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0108", "question": "What is 20 * 6?", "reference_answer": 120, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0110", "question": "What is 5 * 43?", "reference_answer": 215, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0111", "question": "Asha reads 85 pages on Monday and twice as many pages on Tuesday. How many pages does Asha read in total on the two days?", "reference_answer": 255, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0112", "question": "Each ticket costs 6 dollars. A group buys 2 tickets and pays with 110 dollars. How many dollars of change does the group get?", "reference_answer": 98, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0113", "question": "A box holds 11 pencils. A teacher buys 5 boxes and gives away 6 pencils. How many pencils does the teacher have left?", "reference_answer": 49, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0114", "question": "What is (12 + 30) * 17 - 13?", "reference_answer": 701, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0115", "question": "What is (54 + 12) * 3?", "reference_answer": 198, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0116", "question": "What is (48 + 28) * 5 - 56?", "reference_answer": 324, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0117", "question": "What is 207 + 731 + 319?", "reference_answer": 1257, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0118", "question": "A library had 460 books. It received 124 new books and then lent out 106 books. How many books are in the library now?", "reference_answer": 478, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0119", "question": "What is (54 + 47) * 2?", "reference_answer": 202, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0120", "question": "What is 355 + 102 + 330?", "reference_answer": 787, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0121", "question": "What is (19 * 8) - (51 - 11)?", "reference_answer": 112, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0122", "question": "What is 27 + 17 * (5 + 12)?", "reference_answer": 316, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0123", "question": "What is 58 * 15?", "reference_answer": 870, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0126", "question": "Priya earns 22 dollars per day for 8 days and then spends 122 dollars. How many dollars does Priya have left?", "reference_answer": 54, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0127", "question": "What is 47 + 19 * (3 + 8)?", "reference_answer": 256, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0128", "question": "What is 20 + 5 * (5 + 4)?", "reference_answer": 65, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0129", "question": "What is 498 + 785 - 649?", "reference_answer": 634, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0131", "question": "Each ticket costs 17 dollars. A group buys 2 tickets and pays with 125 dollars. How many dollars of change does the group get?", "reference_answer": 91, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0132", "question": "What is 727 - 599 + 125?", "reference_answer": 253, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0133", "question": "What is 26 * 14?", "reference_answer": 364, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0136", "question": "A hall has 4 rows of chairs with 9 chairs in each row. 22 chairs are broken. How many chairs are not broken?", "reference_answer": 14, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0138", "question": "Quinn reads 24 pages on Monday and twice as many pages on Tuesday. How many pages does Quinn read in total on the two days?", "reference_answer": 72, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0139", "question": "What is (9 * 8) - (11 - 59)?", "reference_answer": 120, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0140", "question": "What is (43 + 21) * 4 - 27?", "reference_answer": 229, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0142", "question": "What is 815 + 226 - 237?", "reference_answer": 804, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0143", "question": "Eli has 25 marbles. Eli buys 7 bags with 7 marbles in each bag. How many marbles does Eli have now?", "reference_answer": 74, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0144", "question": "Chen has 36 marbles. Chen buys 6 bags with 7 marbles in each bag. How many marbles does Chen have now?", "reference_answer": 78, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0146", "question": "What is 12 * 24?", "reference_answer": 288, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0147", "question": "What is 150 + 965 + 556?", "reference_answer": 1671, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0148", "question": "Chen reads 69 pages on Monday and twice as many pages on Tuesday. How many pages does Chen read in total on the two days?", "reference_answer": 207, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0150", "question": "Kofi earns 45 dollars per day for 6 days and then spends 84 dollars. How many dollars does Kofi have left?", "reference_answer": 186, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0151", "question": "What is 15 * 15?", "reference_answer": 225, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0152", "question": "A box holds 14 pencils. A teacher buys 10 boxes and gives away 32 pencils. How many pencils does the teacher have left?", "reference_answer": 108, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0153", "question": "What is 16 * 14?", "reference_answer": 224, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0154", "question": "What is 727 + 966 + 226?", "reference_answer": 1919, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0155", "question": "What is 547 + 894 - 576?", "reference_answer": 865, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0157", "question": "What is 68 * 17?", "reference_answer": 1156, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0158", "question": "What is 14 * 27?", "reference_answer": 378, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0159", "question": "Kofi earns 54 dollars per day for 4 days and then spends 55 dollars. How many dollars does Kofi have left?", "reference_answer": 161, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0160", "question": "What is (10 * 13) - (10 - 21)?", "reference_answer": 141, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0161", "question": "A bus has 62 passengers. At the first stop, 41 passengers get off and 26 passengers get on. How many passengers are on the bus now?", "reference_answer": 47, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0163", "question": "What is (24 - 2) * (17 + 3)?", "reference_answer": 440, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0164", "question": "What is 7 * (30 - 14)?", "reference_answer": 112, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0165", "question": "What is (33 + 10) * 8?", "reference_answer": 344, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0166", "question": "What is (49 + 13) * 3 - 26?", "reference_answer": 160, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0167", "question": "What is (56 + 60) * 19?", "reference_answer": 2204, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0168", "question": "A library had 124 books. It received 114 new books and then lent out 37 books. How many books are in the library now?", "reference_answer": 201, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0169", "question": "What is 692 + 927 - 554?", "reference_answer": 1065, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0170", "question": "What is 97 * 8?", "reference_answer": 776, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0171", "question": "A library had 371 books. It received 111 new books and then lent out 188 books. How many books are in the library now?", "reference_answer": 294, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0172", "question": "What is 792 + 662 + 974?", "reference_answer": 2428, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0173", "question": "What is 23 * 16?", "reference_answer": 368, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0174", "question": "A farm collects 14 eggs each day for 12 days. Then 92 eggs are sold. How many eggs are left?", "reference_answer": 76, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0175", "question": "What is (11 + 58) * 2?", "reference_answer": 138, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0176", "question": "What is 817 - 241 - 334?", "reference_answer": 242, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0178", "question": "A library had 188 books. It received 147 new books and then lent out 121 books. How many books are in the library now?", "reference_answer": 214, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0179", "question": "What is 5 * 78?", "reference_answer": 390, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0180", "question": "What is 56 * 19?", "reference_answer": 1064, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0181", "question": "A bus has 32 passengers. At the first stop, 1 passengers get off and 24 passengers get on. How many passengers are on the bus now?", "reference_answer": 55, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0182", "question": "What is 14 * 89?", "reference_answer": 1246, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0183", "question": "What is 50 * 14?", "reference_answer": 700, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0184", "question": "What is 7 * 68?", "reference_answer": 476, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0185", "question": "A bus has 30 passengers. At the first stop, 29 passengers get off and 40 passengers get on. How many passengers are on the bus now?", "reference_answer": 41, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0186", "question": "What is 71 * 19?", "reference_answer": 1349, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0188", "question": "A box holds 19 pencils. A teacher buys 8 boxes and gives away 127 pencils. How many pencils does the teacher have left?", "reference_answer": 25, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0190", "question": "A farm collects 22 eggs each day for 8 days. Then 76 eggs are sold. How many eggs are left?", "reference_answer": 100, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0191", "question": "What is (20 * 13) - (50 - 14)?", "reference_answer": 224, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0192", "question": "What is 323 + 538 + 446?", "reference_answer": 1307, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0193", "question": "What is 4 * 87?", "reference_answer": 348, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0194", "question": "What is (27 - 8) * (5 + 7)?", "reference_answer": 228, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0195", "question": "What is 88 * 16?", "reference_answer": 1408, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0198", "question": "A farm collects 10 eggs each day for 5 days. Then 33 eggs are sold. How many eggs are left?", "reference_answer": 17, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0199", "question": "What is 95 * 19?", "reference_answer": 1805, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0200", "question": "What is (9 * 12) - (38 - 12)?", "reference_answer": 82, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0201", "question": "What is 18 * 57?", "reference_answer": 1026, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0203", "question": "What is 929 - 857 + 629?", "reference_answer": 701, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0204", "question": "What is (3 * 3) - (46 - 40)?", "reference_answer": 3, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0205", "question": "What is 223 - 142 + 232?", "reference_answer": 313, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0206", "question": "What is 6 * 87?", "reference_answer": 522, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0207", "question": "What is (30 + 30) * 17 - 39?", "reference_answer": 981, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0208", "question": "What is 56 - (15 + 6) * 2?", "reference_answer": 14, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0209", "question": "What is 101 + 975 - 624?", "reference_answer": 452, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0210", "question": "What is 590 - 784 + 922?", "reference_answer": 728, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0211", "question": "What is 269 - 133 + 817?", "reference_answer": 953, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0212", "question": "What is 48 * 5?", "reference_answer": 240, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0214", "question": "What is (30 + 15) * 10 - 46?", "reference_answer": 404, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0216", "question": "What is 416 + 682 + 521?", "reference_answer": 1619, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0218", "question": "A hall has 7 rows of chairs with 5 chairs in each row. 21 chairs are broken. How many chairs are not broken?", "reference_answer": 14, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0219", "question": "A bus has 52 passengers. At the first stop, 18 passengers get off and 19 passengers get on. How many passengers are on the bus now?", "reference_answer": 53, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0220", "question": "What is 858 + 555 - 601?", "reference_answer": 812, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0221", "question": "What is 166 - 349 + 514?", "reference_answer": 331, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0222", "question": "What is 897 + 409 - 293?", "reference_answer": 1013, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0223", "question": "What is (19 + 22) * 2 - 29?", "reference_answer": 53, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0224", "question": "What is 13 * 83?", "reference_answer": 1079, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0225", "question": "A bus has 41 passengers. At the first stop, 27 passengers get off and 6 passengers get on. How many passengers are on the bus now?", "reference_answer": 20, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0227", "question": "What is 38 * 11?", "reference_answer": 418, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0229", "question": "A farm collects 20 eggs each day for 5 days. Then 51 eggs are sold. How many eggs are left?", "reference_answer": 49, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0230", "question": "What is 74 * 14?", "reference_answer": 1036, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0231", "question": "What is 192 + 820 - 499?", "reference_answer": 513, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0232", "question": "What is 58 - (9 + 19) * 2?", "reference_answer": 2, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0233", "question": "What is 653 - 213 + 442?", "reference_answer": 882, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0234", "question": "What is 675 - 506 + 404?", "reference_answer": 573, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0235", "question": "What is 366 + 624 - 492?", "reference_answer": 498, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0236", "question": "What is (48 + 56) * 14 - 52?", "reference_answer": 1404, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0237", "question": "What is (20 * 9) - (50 - 37)?", "reference_answer": 167, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0239", "question": "What is 51 - (5 + 8) * 2?", "reference_answer": 25, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0240", "question": "What is 473 + 842 + 136?", "reference_answer": 1451, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0242", "question": "What is 735 - 742 + 774?", "reference_answer": 767, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0243", "question": "What is 990 + 339 - 856?", "reference_answer": 473, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0244", "question": "What is 3 * 32?", "reference_answer": 96, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0245", "question": "What is 763 + 998 - 955?", "reference_answer": 806, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0246", "question": "What is 691 - 318 - 168?", "reference_answer": 205, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0247", "question": "A hall has 8 rows of chairs with 19 chairs in each row. 145 chairs are broken. How many chairs are not broken?", "reference_answer": 7, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0250", "question": "What is 9 * 20?", "reference_answer": 180, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0251", "question": "What is 829 + 674 - 123?", "reference_answer": 1380, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0252", "question": "A box holds 14 pencils. A teacher buys 10 boxes and gives away 16 pencils. How many pencils does the teacher have left?", "reference_answer": 124, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0254", "question": "What is 37 + 6 * (16 + 16)?", "reference_answer": 229, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0255", "question": "What is (60 + 31) * 5?", "reference_answer": 455, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0259", "question": "What is (21 + 27) * 3 - 46?", "reference_answer": 98, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0261", "question": "What is (26 + 11) * 19 - 36?", "reference_answer": 667, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0262", "question": "What is 37 * 4?", "reference_answer": 148, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0263", "question": "What is 14 * 42?", "reference_answer": 588, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0264", "question": "A box holds 17 pencils. A teacher buys 5 boxes and gives away 82 pencils. How many pencils does the teacher have left?", "reference_answer": 3, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0265", "question": "A bus has 43 passengers. At the first stop, 36 passengers get off and 31 passengers get on. How many passengers are on the bus now?", "reference_answer": 38, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0266", "question": "A library had 422 books. It received 101 new books and then lent out 230 books. How many books are in the library now?", "reference_answer": 293, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0267", "question": "What is 487 + 660 - 204?", "reference_answer": 943, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0268", "question": "What is 96 * 8?", "reference_answer": 768, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0269", "question": "What is 11 * 53?", "reference_answer": 583, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0270", "question": "What is (36 + 38) * 2 - 38?", "reference_answer": 110, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0271", "question": "What is 17 * 59?", "reference_answer": 1003, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0272", "question": "Lena earns 25 dollars per day for 8 days and then spends 127 dollars. How many dollars does Lena have left?", "reference_answer": 73, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0273", "question": "Quinn reads 79 pages on Monday and twice as many pages on Tuesday. How many pages does Quinn read in total on the two days?", "reference_answer": 237, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0274", "question": "What is 93 * 7?", "reference_answer": 651, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0275", "question": "Ben earns 13 dollars per day for 9 days and then spends 13 dollars. How many dollars does Ben have left?", "reference_answer": 104, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0276", "question": "What is 197 - 885 + 866?", "reference_answer": 178, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0277", "question": "What is (51 + 27) * 19 - 49?", "reference_answer": 1433, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0278", "question": "What is (16 * 18) - (45 - 42)?", "reference_answer": 285, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0280", "question": "Tara has 29 marbles. Tara buys 9 bags with 7 marbles in each bag. How many marbles does Tara have now?", "reference_answer": 92, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0281", "question": "What is (4 * 7) - (25 - 12)?", "reference_answer": 15, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0282", "question": "What is 63 * 5?", "reference_answer": 315, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0283", "question": "What is 723 + 228 - 940?", "reference_answer": 11, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0284", "question": "What is 402 + 902 - 867?", "reference_answer": 437, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0285", "question": "What is 864 + 161 - 513?", "reference_answer": 512, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0286", "question": "What is 869 + 448 + 789?", "reference_answer": 2106, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0287", "question": "What is 366 - 691 + 839?", "reference_answer": 514, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0288", "question": "A box holds 14 pencils. A teacher buys 8 boxes and gives away 85 pencils. How many pencils does the teacher have left?", "reference_answer": 27, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0289", "question": "Omar earns 40 dollars per day for 9 days and then spends 125 dollars. How many dollars does Omar have left?", "reference_answer": 235, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0290", "question": "What is 3 * 52?", "reference_answer": 156, "category": "multiplication", "split": "test", "generation_seed": 20261009}
+{"id": "q0291", "question": "What is 927 - 868 + 679?", "reference_answer": 738, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0292", "question": "What is 356 + 262 + 879?", "reference_answer": 1497, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0293", "question": "What is 498 + 842 + 588?", "reference_answer": 1928, "category": "add_sub", "split": "test", "generation_seed": 20261009}
+{"id": "q0295", "question": "What is 20 + 12 * (4 + 17)?", "reference_answer": 272, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0296", "question": "Each ticket costs 5 dollars. A group buys 9 tickets and pays with 142 dollars. How many dollars of change does the group get?", "reference_answer": 97, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0297", "question": "Priya reads 58 pages on Monday and twice as many pages on Tuesday. How many pages does Priya read in total on the two days?", "reference_answer": 174, "category": "word_problem", "split": "test", "generation_seed": 20261009}
+{"id": "q0298", "question": "What is 10 * (53 - 4)?", "reference_answer": 490, "category": "parentheses", "split": "test", "generation_seed": 20261009}
+{"id": "q0299", "question": "What is 99 * 14?", "reference_answer": 1386, "category": "multiplication", "split": "test", "generation_seed": 20261009}
